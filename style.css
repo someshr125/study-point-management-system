@@ -55,6 +55,24 @@ button:hover {
     margin-top: 20px;
 }
 
+/* About Section */
+section {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #FFFFFF;
+}
+
+section h2 {
+    color: #800000;
+}
+
+section p {
+    color: #800000;
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+
 footer {
     background-color: #800000;
     color: white;
