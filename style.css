@@ -90,6 +90,27 @@ section li::marker {
     color: #FDDA0D;
 }
 
+
+/* Contact Section */
+#contact {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #FFFFFF;
+    border-top: 2px solid #FDDA0D;
+}
+
+#contact h2 {
+    color: #800000;
+}
+
+#contact p {
+    color: #800000;
+    line-height: 1.6;
+    margin: 15px auto;
+}
+
+
+
 footer {
     background-color: #800000;
     color: white;
